@@ -1,0 +1,22 @@
+{
+  "users": [
+    {
+      "id": "3",
+      "name": "Priya Sharma",
+      "email": "priya.sharma@example.com",
+      "phone": "9988776655"
+    },
+    {
+      "id": "4",
+      "name": "Rohan Das",
+      "email": "rohan.das@example.com",
+      "phone": "9090909090"
+    },
+    {
+      "id": "c79b",
+      "name": "lokesh",
+      "email": "lok@mail.com",
+      "phone": "3947274473"
+    }
+  ]
+}
