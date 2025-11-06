@@ -18,5 +18,45 @@
       "email": "lok@mail.com",
       "phone": "3947274473"
     }
-  ]
+  ],
+  "doctors": [
+    {
+      "id": "1",
+      "name": "Dr. Sarah Johnson",
+      "specialty": "Cardiologist",
+      "available": true,
+      "email": "sarah.johnson@hospital.com"
+    },
+    {
+      "id": "2",
+      "name": "Dr. Michael Chen",
+      "specialty": "Neurologist",
+      "available": true,
+      "email": "michael.chen@hospital.com"
+    },
+    {
+      "id": "3",
+      "name": "Dr. Emily Rodriguez",
+      "specialty": "Pediatrician",
+      "available": true,
+      "email": "emily.rodriguez@hospital.com"
+    },
+    {
+      "id": "4",
+      "name": "Dr. James Wilson",
+      "specialty": "Orthopedic Surgeon",
+      "available": true,
+      "email": "james.wilson@hospital.com"
+    },
+    {
+      "id": "5",
+      "name": "Dr. Aisha Patel",
+      "specialty": "Dermatologist",
+      "available": true,
+      "email": "aisha.patel@hospital.com"
+    }
+  ],
+  "appointmentDrafts": [],
+  "appointments": [],
+  "appointmentStatus": []
 }
